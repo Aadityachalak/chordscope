@@ -1,0 +1,23 @@
+.venv*/
+.pytest_cache/
+__pycache__/
+.ipynb_checkpoints/
+*.egg-info/
+
+# audio is big and often copyrighted: keep it out of git
+data/**/*.wav
+data/**/*.mp3
+data/**/*.flac
+data/**/*.m4a
+data/**/*.ogg
+!data/test_audio/.gitkeep
+separated/
+cache/
+
+# generated locally (Day 4)
+data/stems/
+data/cache/
+data/results/
+*.pred.lab
+logs/
+data/library/

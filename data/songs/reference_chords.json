@@ -1,0 +1,13 @@
+{
+  "_about": "Chords each song uses, as they SOUND (concert pitch), from published chord sheets. Used to score real songs, which have no timed ground truth. A file matches an entry if its name contains the 'match' text (case-insensitive).",
+  "songs": [
+    {"match": "boulevard", "title": "Boulevard of Broken Dreams (Green Day)", "key": "F minor",
+     "chords": ["F:min", "G#:maj", "D#:maj", "A#:maj", "C#:maj", "C:maj"],
+     "note": "Usually played capo 1 as Em G D A / C G D Em / B7. Outro adds D (C# shape) and E (D# shape)."},
+    {"match": "summer of 69", "title": "Summer of '69 (Bryan Adams)", "key": "D major",
+     "chords": ["D:maj", "A:maj", "B:min", "G:maj", "F:maj", "A#:maj", "C:maj"],
+     "note": "Key change to F for one section (F Bb C)."},
+    {"match": "sunshine", "title": "Give Me Some Sunshine (3 Idiots)", "key": "C major",
+     "chords": ["C:maj", "G:maj", "F:maj", "D:min"]}
+  ]
+}

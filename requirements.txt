@@ -1,0 +1,28 @@
+# chordscope dependencies. Python 3.10 or 3.11.
+# Windows: start_chordscope.bat installs these for you.
+
+# Chord recognition
+numpy
+scipy
+librosa>=0.10
+soundfile
+
+# Web app
+fastapi
+uvicorn
+python-multipart
+
+# Lyrics come from LRCLIB (no package needed). Optional fallback: transcribing with Whisper
+# (the model, ~460 MB, downloads the first time you use "Transcribe").
+faster-whisper
+
+# Better accuracy: separates vocals and guitar. Large (pulls in PyTorch, ~1 GB). CPU is fine.
+demucs
+
+# Notebooks, evaluation and tests
+matplotlib
+mir_eval
+jupyter
+ipykernel
+pytest
+httpx
